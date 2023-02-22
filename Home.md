@@ -27,5 +27,6 @@ Par la suite, une simple page avec vos discussions en cours sera visible. En cli
 ## Conception
 
 ### Schéma de base de données
-![HE-ARC BlooBloop](https://user-images.githubusercontent.com/48490315/220617456-5038a1ed-7e3f-4338-9a32-ef0cdfa528b5.png)
+
+![HE-ARC BlooBloop](https://user-images.githubusercontent.com/48490315/220617645-a70bc1c9-12c1-4a35-9dd4-6620098c126e.png)
 
