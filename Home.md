@@ -8,6 +8,9 @@ Pas de blabla, que du bloobloop !
  - [Théo Vuilliomenet](mailto:theo.vuilliomenet@he-arc.ch)
 
 ## Analyse
+
+[Cahier des charges](Cahier des charges)
+
 ### Cahier des charges
 #### Contexte
 BlooBloop est une messagerie en ligne simple. Nous avons a coeur de proposer une nouvelle messagerie qui se veut agréable et simple à utiliser. Elle proposera une interface utilisateur similaire aux autres messageries pour s'inspirer de leur aspect user-friendly. Au démarrage de l'application, une page de connexion appraîtra et permettra à l'utilisateur de se créer un compte.
@@ -26,10 +29,13 @@ Par la suite, une simple page avec vos discussions en cours sera visible. En cli
 
 ## Conception
 
+[Base de données](Base de données)
+
 ### Schéma de base de données
 
 ![HE-ARC BlooBloop](https://user-images.githubusercontent.com/48490315/220617645-a70bc1c9-12c1-4a35-9dd4-6620098c126e.png)
 
+[Maquette](Maquette)
 ## Maquettes
 
 ### Version mobile
