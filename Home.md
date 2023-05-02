@@ -9,13 +9,13 @@ Pas de blabla, que du bloobloop !
 
 ## Analyse
 
-[Cahier des charges](https://github.com/HE-Arc/BlooBloop/wiki/Cahier-des-charges)
+➡ [Cahier des charges](https://github.com/HE-Arc/BlooBloop/wiki/Cahier-des-charges)
 
 ## Conception
 
-[Base de données](https://github.com/HE-Arc/BlooBloop/wiki/Sch%C3%A9ma-de-base-de-donn%C3%A9es)
+➡ [Base de données](https://github.com/HE-Arc/BlooBloop/wiki/Sch%C3%A9ma-de-base-de-donn%C3%A9es)
 
-[Maquette](https://github.com/HE-Arc/BlooBloop/wiki/Maquette)
+➡ [Maquette](https://github.com/HE-Arc/BlooBloop/wiki/Maquette)
 
 ## Présentation
 
@@ -31,8 +31,10 @@ Version PDF : [BlooBloop.pdf](https://github.com/HE-Arc/BlooBloop/files/11375320
 
 **Utilisateur** : django
 
-**--> Connexion** : `ssh django@157.26.64.211 -p30880`
+**➡ Connexion** : `ssh django@157.26.64.211 -p30880`
 
 ## Guide d'utilisation
 
 Aucun compte ne possède de privilèges particuliers. Vous pouvez donc créer votre compte pour utiliser l'application.
+
+➡ [BlooBloop](https://bloo-bloop.k8s.ing.he-arc.ch/)
