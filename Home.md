@@ -8,7 +8,7 @@ Pas de blabla, que du bloobloop !
  - [Théo Vuilliomenet](mailto:theo.vuilliomenet@he-arc.ch)
 
 ## Analyse
-[adad](https://github.com/HE-Arc/BlooBloop/wiki/Cahier-des-charges)
+
 [Cahier des charges](https://github.com/HE-Arc/BlooBloop/wiki/Cahier-des-charges)
 
 ### Cahier des charges
@@ -29,7 +29,7 @@ Par la suite, une simple page avec vos discussions en cours sera visible. En cli
 
 ## Conception
 
-[Base de données](Base de données)
+[Base de données](https://github.com/HE-Arc/BlooBloop/wiki/Sch%C3%A9ma-de-base-de-donn%C3%A9es)
 
 ### Schéma de base de données
 
