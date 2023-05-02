@@ -17,8 +17,6 @@ Pas de blabla, que du bloobloop !
 
 [Maquette](https://github.com/HE-Arc/BlooBloop/wiki/Maquette)
 
-[Routes](https://github.com/HE-Arc/BlooBloop/wiki/Routes)
-
 ## Présentation
 
 Version PowerPoint : [BlooBloop.pptx](https://github.com/HE-Arc/BlooBloop/files/11375308/BlooBloop.pptx)
