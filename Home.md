@@ -11,37 +11,30 @@ Pas de blabla, que du bloobloop !
 
 [Cahier des charges](https://github.com/HE-Arc/BlooBloop/wiki/Cahier-des-charges)
 
-### Cahier des charges
-#### Contexte
-BlooBloop est une messagerie en ligne simple. Nous avons a coeur de proposer une nouvelle messagerie qui se veut agréable et simple à utiliser. Elle proposera une interface utilisateur similaire aux autres messageries pour s'inspirer de leur aspect user-friendly. Au démarrage de l'application, une page de connexion appraîtra et permettra à l'utilisateur de se créer un compte.
-Par la suite, une simple page avec vos discussions en cours sera visible. En cliquant sur les discussions vous pourrez visualiser le fil de la discussion.
-
-#### Objectifs principaux
- - CRUD sur des **messages**
- - CRUD sur des **conversations**
- - Login / Register
- - Messagerie par polling
-
-#### Objectifs secondaires
- - Messagerie par WebSocket
- - Modification du profil
- - Son "BlooBloop" lorsque l'on reçoit un message
-
 ## Conception
 
 [Base de données](https://github.com/HE-Arc/BlooBloop/wiki/Sch%C3%A9ma-de-base-de-donn%C3%A9es)
 
-### Schéma de base de données
+[Maquette](https://github.com/HE-Arc/BlooBloop/wiki/Maquette)
 
-![HE-ARC BlooBloop](https://user-images.githubusercontent.com/48490315/220617645-a70bc1c9-12c1-4a35-9dd4-6620098c126e.png)
+[Routes](https://github.com/HE-Arc/BlooBloop/wiki/Routes)
 
-[Maquette](Maquette)
-## Maquettes
+## Présentation
 
-### Version mobile
+Version PowerPoint : [BlooBloop.pptx](https://github.com/HE-Arc/BlooBloop/files/11375308/BlooBloop.pptx)
 
-![bloobloop-Mobile](https://user-images.githubusercontent.com/104433873/225710222-c3cbff8d-29d4-4262-97a3-53aee1cf8c50.jpg)
+Version PDF : [BlooBloop.pdf](https://github.com/HE-Arc/BlooBloop/files/11375320/BlooBloop.pdf)
 
-### Version ordinateur
+## Informations sur le container
 
-![bloobloop-Web](https://user-images.githubusercontent.com/104433873/225710250-4ef13d02-6bee-4362-bad0-56e3ee8f6a0f.jpg)
+**Ip du container** : 157.26.64.211
+
+**Port** : 30880
+
+**Utilisateur** : django
+
+**--> Connexion** : `ssh django@157.26.64.211 -p30880`
+
+## Guide d'utilisation
+
+Aucun compte ne possède de privilèges particuliers. Vous pouvez donc créer votre compte pour utiliser l'application.
