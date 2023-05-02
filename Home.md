@@ -9,7 +9,7 @@ Pas de blabla, que du bloobloop !
 
 ## Analyse
 
-[Cahier des charges](Cahier des charges)
+[Cahier des charges](https://github.com/HE-Arc/BlooBloop/wiki/Cahier-des-charges)
 
 ### Cahier des charges
 #### Contexte
