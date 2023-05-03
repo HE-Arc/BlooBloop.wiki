@@ -19,9 +19,9 @@ Pas de blabla, que du bloobloop !
 
 ## Présentation
 
-Version PowerPoint : [BlooBloop.pptx](https://github.com/HE-Arc/BlooBloop/files/11375308/BlooBloop.pptx)
+Version PowerPoint : [BlooBloop.pptx](https://github.com/HE-Arc/BlooBloop/files/11381015/BlooBloop.pptx)
 
-Version PDF : [BlooBloop.pdf](https://github.com/HE-Arc/BlooBloop/files/11375320/BlooBloop.pdf)
+Version PDF : [BlooBloop.pdf](https://github.com/HE-Arc/BlooBloop/files/11381016/BlooBloop.pdf)
 
 ## Informations sur le container
 
